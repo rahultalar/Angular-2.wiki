@@ -1,3 +1,14 @@
 ## Create new app
-ng new flipcart --skip-git --prefix fc
+open node.js command prompt got to desired folder and run below command 
+`ng new flipcart --skip-git --prefix fc`
 
+This will generate new folder with flipcart name and required files
+
+## open folder in visual studio code and load the flipcart folder
+
+## in visual studio code got to view->> Integrated terminal and run below command to run the project 
+`ng serve`
+
+This is load the angular app on http://localhost:4200/
+
+## install Augury plugin for chrome
