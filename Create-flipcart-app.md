@@ -12,3 +12,9 @@ This will generate new folder with flipcart name and required files
 This is load the angular app on http://localhost:4200/
 
 ## install Augury plugin for chrome
+
+## create new component 
+ add new folder 'products' under app folder 
+ Create new comopenent product-list are running below command in products folder
+
+## ng g c product-list --flat
