@@ -19,6 +19,10 @@ To create project folder with required files
 3. Create new app folder with default files. and node packages  
   `ng new your-app-name`
 
+`nge new app-name --skip-git --prefix rt`
+
+
+
 
  
 
