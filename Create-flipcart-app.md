@@ -7,6 +7,7 @@ This will generate new folder with flipcart name and required files
 ## open folder in visual studio code and load the flipcart folder
 
 ## in visual studio code got to view->> Integrated terminal and run below command to run the project 
+
 `ng serve`
 
 This is load the angular app on http://localhost:4200/
@@ -15,6 +16,12 @@ This is load the angular app on http://localhost:4200/
 
 ## create new component 
  add new folder 'products' under app folder 
+
+
  Create new comopenent product-list are running below command in products folder
 
-## ng g c product-list --flat
+ng g c product-list --flat
+
+
+#Angular Directive 
+structural directive start with * 
