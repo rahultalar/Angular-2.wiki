@@ -25,3 +25,14 @@ ng g c product-list --flat
 
 #Angular Directive 
 structural directive start with * 
+
+
+
+#Angular Binding
+
+## property bindings
+## handling events with event bindings
+## handling input with two-way bindings
+## pipes
+
+
