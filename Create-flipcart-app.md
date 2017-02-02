@@ -31,6 +31,12 @@ structural directive start with *
 #Angular Binding
 
 ## property bindings
+
+`<img src="{{product.imageUrl}}">`
+`<img [src]="product.imageUrl">`
+`<img src="http://openclipart.org/{{product.imageUrl}}">`
+
+
 ## handling events with event bindings
 ## handling input with two-way bindings
 ## pipes
