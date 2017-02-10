@@ -35,7 +35,7 @@ structural directive start with *
 interpolation
 `<img src="{{product.imageUrl}}">`
 
-
+Porperty Binding
 `<img [src]="product.imageUrl">`
 `<img src="http://openclipart.org/{{product.imageUrl}}">`
 
