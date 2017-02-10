@@ -32,7 +32,10 @@ structural directive start with *
 
 ## property bindings
 
+interpolation
 `<img src="{{product.imageUrl}}">`
+
+
 `<img [src]="product.imageUrl">`
 `<img src="http://openclipart.org/{{product.imageUrl}}">`
 
