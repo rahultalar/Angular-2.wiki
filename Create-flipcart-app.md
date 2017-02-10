@@ -42,6 +42,24 @@ Porperty Binding
 
 ## handling events with event bindings
 ## handling input with two-way bindings
+two-way binding is applied to input elements
+
+imagine banana in a box 
+
+<input [(ngModel)]='listfilter' >
+
 ## pipes
+
+
+Pipes transform bound properties 
+
+build in pipes 
+
+## Component Lifecycle Hooks
+
+COMPONENT LIFECYCLE
+
+CREATE -> RENDER -> CREATE and RENDER its CHILDREN -> PROCESS CHANGES (when databound property change) -> DESTROY
+
 
 
